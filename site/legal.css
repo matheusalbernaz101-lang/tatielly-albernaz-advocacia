@@ -1,1 +1,7 @@
-body{margin:0;font:16px/1.65 system-ui,sans-serif;color:#1d1d1f;background:#fff}main{max-width:720px;margin:0 auto;padding:24px 18px}h1{font-size:26px;line-height:1.2}h2{font-size:18px;margin-top:26px}a{color:#14263b}
+body{margin:0;font:16px/1.65 system-ui,sans-serif;color:#201c1c;background:#ffffff}main{max-width:720px;margin:0 auto;padding:24px 18px}h1{font-size:26px;line-height:1.2}h2{font-size:18px;margin-top:26px}a{color:#391c19}
+
+/* revisao 16 itens */
+:focus-visible{outline:3px solid #a05c55;outline-offset:3px}
+.btn,.button,.gold-btn,.top-cta,.header-cta,button{white-space:nowrap}
+html,body{overflow-x:clip}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
